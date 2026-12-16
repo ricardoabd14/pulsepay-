@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: pulsepay
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pulsepay
+    username: postgres
+    password: postgres_password
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    show-sql: true
+  flyway:
+    enabled: true
