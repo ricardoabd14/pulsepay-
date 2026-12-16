@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "JavaForge — Painel de Projetos Backend Java",
+  "description": "Painel de APIs e serviços backend em Java e Spring Boot com simulador interativo e alternância de tema.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
